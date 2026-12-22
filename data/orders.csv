@@ -1,0 +1,1476 @@
+invoice_date,Country,orders
+2010-12-01,Australia,1
+2010-12-01,EIRE,2
+2010-12-01,France,1
+2010-12-01,Germany,1
+2010-12-01,Netherlands,1
+2010-12-01,Norway,1
+2010-12-01,United Kingdom,120
+2010-12-02,EIRE,1
+2010-12-02,Germany,1
+2010-12-02,United Kingdom,139
+2010-12-03,Belgium,1
+2010-12-03,EIRE,3
+2010-12-03,France,2
+2010-12-03,Germany,3
+2010-12-03,Italy,1
+2010-12-03,Poland,1
+2010-12-03,Portugal,1
+2010-12-03,Spain,1
+2010-12-03,Switzerland,1
+2010-12-03,United Kingdom,54
+2010-12-05,France,1
+2010-12-05,Germany,4
+2010-12-05,Japan,1
+2010-12-05,Lithuania,3
+2010-12-05,United Kingdom,79
+2010-12-06,EIRE,3
+2010-12-06,Germany,1
+2010-12-06,Portugal,1
+2010-12-06,United Kingdom,97
+2010-12-07,France,2
+2010-12-07,Germany,1
+2010-12-07,Iceland,1
+2010-12-07,United Kingdom,78
+2010-12-08,Australia,1
+2010-12-08,France,1
+2010-12-08,Germany,1
+2010-12-08,Lithuania,1
+2010-12-08,Norway,1
+2010-12-08,Portugal,1
+2010-12-08,United Kingdom,110
+2010-12-09,Channel Islands,1
+2010-12-09,Denmark,1
+2010-12-09,EIRE,1
+2010-12-09,France,4
+2010-12-09,Germany,3
+2010-12-09,Japan,1
+2010-12-09,Portugal,1
+2010-12-09,Spain,1
+2010-12-09,United Kingdom,93
+2010-12-10,EIRE,1
+2010-12-10,France,1
+2010-12-10,Germany,1
+2010-12-10,Portugal,1
+2010-12-10,United Kingdom,72
+2010-12-12,Japan,1
+2010-12-12,United Kingdom,43
+2010-12-13,Germany,1
+2010-12-13,Spain,1
+2010-12-13,United Kingdom,68
+2010-12-14,Cyprus,1
+2010-12-14,Sweden,1
+2010-12-14,United Kingdom,87
+2010-12-15,France,1
+2010-12-15,United Kingdom,72
+2010-12-16,EIRE,1
+2010-12-16,Finland,1
+2010-12-16,France,1
+2010-12-16,United Kingdom,118
+2010-12-17,Australia,1
+2010-12-17,Austria,1
+2010-12-17,Belgium,2
+2010-12-17,EIRE,2
+2010-12-17,France,2
+2010-12-17,Germany,8
+2010-12-17,Portugal,1
+2010-12-17,Spain,1
+2010-12-17,Sweden,1
+2010-12-17,United Kingdom,47
+2010-12-19,EIRE,1
+2010-12-19,Germany,1
+2010-12-19,United Kingdom,21
+2010-12-20,Bahrain,1
+2010-12-20,France,2
+2010-12-20,Germany,1
+2010-12-20,Netherlands,1
+2010-12-20,Switzerland,1
+2010-12-20,United Kingdom,55
+2010-12-21,Belgium,1
+2010-12-21,EIRE,1
+2010-12-21,France,1
+2010-12-21,Italy,1
+2010-12-21,Netherlands,1
+2010-12-21,United Kingdom,49
+2010-12-22,Belgium,1
+2010-12-22,France,1
+2010-12-22,United Kingdom,14
+2010-12-23,EIRE,1
+2010-12-23,Germany,2
+2010-12-23,United Kingdom,24
+2011-01-04,Sweden,1
+2011-01-04,United Kingdom,35
+2011-01-05,France,2
+2011-01-05,United Kingdom,53
+2011-01-06,Australia,2
+2011-01-06,France,2
+2011-01-06,United Kingdom,46
+2011-01-07,France,2
+2011-01-07,Germany,4
+2011-01-07,Spain,1
+2011-01-07,United Kingdom,46
+2011-01-09,EIRE,1
+2011-01-09,France,1
+2011-01-09,Portugal,2
+2011-01-09,United Kingdom,44
+2011-01-10,Australia,1
+2011-01-10,France,1
+2011-01-10,Germany,2
+2011-01-10,Israel,1
+2011-01-10,Spain,1
+2011-01-10,United Kingdom,33
+2011-01-11,Australia,1
+2011-01-11,France,4
+2011-01-11,Germany,1
+2011-01-11,Spain,2
+2011-01-11,United Kingdom,50
+2011-01-12,Belgium,1
+2011-01-12,Cyprus,1
+2011-01-12,France,3
+2011-01-12,Germany,1
+2011-01-12,United Kingdom,39
+2011-01-13,Germany,1
+2011-01-13,Italy,1
+2011-01-13,United Kingdom,42
+2011-01-14,Australia,1
+2011-01-14,EIRE,1
+2011-01-14,France,3
+2011-01-14,Germany,3
+2011-01-14,Netherlands,1
+2011-01-14,United Kingdom,38
+2011-01-16,United Kingdom,25
+2011-01-17,Australia,1
+2011-01-17,France,1
+2011-01-17,Germany,2
+2011-01-17,Poland,1
+2011-01-17,United Kingdom,46
+2011-01-18,EIRE,1
+2011-01-18,Germany,1
+2011-01-18,Portugal,1
+2011-01-18,Spain,1
+2011-01-18,United Kingdom,36
+2011-01-19,Australia,1
+2011-01-19,France,1
+2011-01-19,Germany,1
+2011-01-19,Netherlands,1
+2011-01-19,Spain,1
+2011-01-19,Switzerland,2
+2011-01-19,United Kingdom,28
+2011-01-20,Australia,1
+2011-01-20,Belgium,1
+2011-01-20,EIRE,1
+2011-01-20,France,1
+2011-01-20,Netherlands,1
+2011-01-20,United Kingdom,33
+2011-01-21,Finland,1
+2011-01-21,Italy,1
+2011-01-21,Netherlands,1
+2011-01-21,United Kingdom,35
+2011-01-23,France,1
+2011-01-23,United Kingdom,26
+2011-01-24,EIRE,1
+2011-01-24,France,1
+2011-01-24,Germany,3
+2011-01-24,Greece,1
+2011-01-24,Hong Kong,1
+2011-01-24,Spain,1
+2011-01-24,United Kingdom,44
+2011-01-25,Belgium,1
+2011-01-25,Finland,1
+2011-01-25,Germany,3
+2011-01-25,Singapore,1
+2011-01-25,United Kingdom,60
+2011-01-26,EIRE,1
+2011-01-26,Germany,2
+2011-01-26,Iceland,1
+2011-01-26,Italy,1
+2011-01-26,Portugal,1
+2011-01-26,United Kingdom,50
+2011-01-27,Channel Islands,1
+2011-01-27,EIRE,1
+2011-01-27,Germany,3
+2011-01-27,Lebanon,1
+2011-01-27,Spain,1
+2011-01-27,United Kingdom,45
+2011-01-28,Australia,1
+2011-01-28,France,3
+2011-01-28,Sweden,1
+2011-01-28,Switzerland,1
+2011-01-28,United Kingdom,34
+2011-01-30,United Kingdom,24
+2011-01-31,France,2
+2011-01-31,Germany,4
+2011-01-31,Netherlands,1
+2011-01-31,United Kingdom,55
+2011-02-01,Austria,1
+2011-02-01,EIRE,1
+2011-02-01,France,1
+2011-02-01,Germany,1
+2011-02-01,Netherlands,1
+2011-02-01,Spain,1
+2011-02-01,Sweden,1
+2011-02-01,United Kingdom,56
+2011-02-02,Austria,1
+2011-02-02,EIRE,1
+2011-02-02,France,2
+2011-02-02,Germany,1
+2011-02-02,Norway,1
+2011-02-02,United Kingdom,56
+2011-02-03,Belgium,1
+2011-02-03,EIRE,1
+2011-02-03,Germany,3
+2011-02-03,Spain,1
+2011-02-03,United Kingdom,39
+2011-02-04,EIRE,1
+2011-02-04,France,1
+2011-02-04,Japan,1
+2011-02-04,Poland,1
+2011-02-04,Switzerland,2
+2011-02-04,United Kingdom,46
+2011-02-06,United Kingdom,11
+2011-02-07,Australia,3
+2011-02-07,Cyprus,2
+2011-02-07,United Kingdom,37
+2011-02-08,France,1
+2011-02-08,Netherlands,1
+2011-02-08,Poland,1
+2011-02-08,United Kingdom,42
+2011-02-09,Belgium,1
+2011-02-09,France,1
+2011-02-09,Germany,1
+2011-02-09,Japan,1
+2011-02-09,Spain,1
+2011-02-09,United Kingdom,24
+2011-02-10,France,1
+2011-02-10,Germany,2
+2011-02-10,United Kingdom,38
+2011-02-11,Belgium,1
+2011-02-11,Germany,1
+2011-02-11,United Kingdom,43
+2011-02-13,United Kingdom,20
+2011-02-14,EIRE,2
+2011-02-14,Germany,2
+2011-02-14,Spain,1
+2011-02-14,United Arab Emirates,1
+2011-02-14,United Kingdom,36
+2011-02-15,Australia,1
+2011-02-15,Channel Islands,1
+2011-02-15,EIRE,2
+2011-02-15,France,1
+2011-02-15,United Kingdom,53
+2011-02-16,Cyprus,1
+2011-02-16,Denmark,1
+2011-02-16,France,1
+2011-02-16,Israel,1
+2011-02-16,Norway,1
+2011-02-16,United Kingdom,58
+2011-02-17,Belgium,2
+2011-02-17,EIRE,1
+2011-02-17,France,1
+2011-02-17,Germany,2
+2011-02-17,United Kingdom,61
+2011-02-18,EIRE,1
+2011-02-18,France,2
+2011-02-18,Germany,1
+2011-02-18,Italy,1
+2011-02-18,United Kingdom,33
+2011-02-20,United Kingdom,26
+2011-02-21,Belgium,1
+2011-02-21,Cyprus,1
+2011-02-21,EIRE,2
+2011-02-21,France,2
+2011-02-21,Germany,2
+2011-02-21,Netherlands,2
+2011-02-21,Portugal,1
+2011-02-21,United Kingdom,26
+2011-02-22,Netherlands,1
+2011-02-22,United Kingdom,51
+2011-02-23,EIRE,1
+2011-02-23,France,2
+2011-02-23,Germany,1
+2011-02-23,United Kingdom,59
+2011-02-24,Finland,1
+2011-02-24,Saudi Arabia,1
+2011-02-24,Switzerland,1
+2011-02-24,United Kingdom,52
+2011-02-25,Belgium,1
+2011-02-25,Germany,2
+2011-02-25,Switzerland,1
+2011-02-25,United Kingdom,45
+2011-02-27,Australia,1
+2011-02-27,France,1
+2011-02-27,United Kingdom,31
+2011-02-28,Belgium,1
+2011-02-28,Czech Republic,1
+2011-02-28,France,4
+2011-02-28,Portugal,1
+2011-02-28,Switzerland,1
+2011-02-28,United Kingdom,47
+2011-03-01,Belgium,1
+2011-03-01,EIRE,1
+2011-03-01,Finland,2
+2011-03-01,France,2
+2011-03-01,Germany,1
+2011-03-01,Norway,1
+2011-03-01,United Kingdom,52
+2011-03-02,Channel Islands,1
+2011-03-02,Japan,1
+2011-03-02,United Kingdom,41
+2011-03-03,Australia,1
+2011-03-03,Austria,1
+2011-03-03,Belgium,1
+2011-03-03,France,2
+2011-03-03,Germany,2
+2011-03-03,United Kingdom,42
+2011-03-04,EIRE,2
+2011-03-04,France,1
+2011-03-04,Greece,1
+2011-03-04,Italy,1
+2011-03-04,Japan,1
+2011-03-04,Spain,2
+2011-03-04,United Kingdom,41
+2011-03-06,United Kingdom,27
+2011-03-07,Germany,3
+2011-03-07,Japan,1
+2011-03-07,United Kingdom,63
+2011-03-08,Germany,3
+2011-03-08,Portugal,1
+2011-03-08,United Kingdom,44
+2011-03-09,Australia,1
+2011-03-09,Channel Islands,1
+2011-03-09,Netherlands,1
+2011-03-09,Switzerland,1
+2011-03-09,United Kingdom,49
+2011-03-10,Channel Islands,1
+2011-03-10,Cyprus,1
+2011-03-10,EIRE,4
+2011-03-10,Sweden,1
+2011-03-10,United Kingdom,49
+2011-03-11,France,1
+2011-03-11,Germany,1
+2011-03-11,United Kingdom,48
+2011-03-13,France,1
+2011-03-13,United Kingdom,15
+2011-03-14,Belgium,1
+2011-03-14,Canada,1
+2011-03-14,EIRE,3
+2011-03-14,France,1
+2011-03-14,Netherlands,1
+2011-03-14,Sweden,1
+2011-03-14,United Kingdom,42
+2011-03-15,EIRE,3
+2011-03-15,France,1
+2011-03-15,Poland,1
+2011-03-15,United Kingdom,46
+2011-03-16,France,2
+2011-03-16,Germany,1
+2011-03-16,Spain,2
+2011-03-16,United Kingdom,47
+2011-03-17,Denmark,1
+2011-03-17,EIRE,1
+2011-03-17,Germany,2
+2011-03-17,Italy,1
+2011-03-17,Norway,1
+2011-03-17,United Kingdom,56
+2011-03-18,EIRE,1
+2011-03-18,Germany,5
+2011-03-18,United Kingdom,57
+2011-03-20,Belgium,1
+2011-03-20,EIRE,1
+2011-03-20,Finland,1
+2011-03-20,France,1
+2011-03-20,Germany,2
+2011-03-20,United Kingdom,54
+2011-03-21,Belgium,1
+2011-03-21,France,2
+2011-03-21,United Kingdom,50
+2011-03-22,France,1
+2011-03-22,Germany,2
+2011-03-22,Netherlands,1
+2011-03-22,Norway,1
+2011-03-22,Spain,1
+2011-03-22,United Kingdom,46
+2011-03-23,Austria,1
+2011-03-23,Belgium,2
+2011-03-23,France,4
+2011-03-23,Portugal,1
+2011-03-23,United Kingdom,55
+2011-03-24,Australia,1
+2011-03-24,Belgium,2
+2011-03-24,EIRE,1
+2011-03-24,Spain,1
+2011-03-24,Sweden,1
+2011-03-24,United Kingdom,61
+2011-03-25,EIRE,1
+2011-03-25,France,1
+2011-03-25,Germany,3
+2011-03-25,Netherlands,2
+2011-03-25,Spain,1
+2011-03-25,Switzerland,1
+2011-03-25,United Kingdom,47
+2011-03-27,France,1
+2011-03-27,United Kingdom,31
+2011-03-28,EIRE,1
+2011-03-28,France,1
+2011-03-28,Germany,3
+2011-03-28,Italy,1
+2011-03-28,Portugal,1
+2011-03-28,Spain,1
+2011-03-28,United Kingdom,51
+2011-03-29,EIRE,1
+2011-03-29,Netherlands,2
+2011-03-29,United Kingdom,59
+2011-03-30,Finland,1
+2011-03-30,Germany,1
+2011-03-30,Netherlands,1
+2011-03-30,Switzerland,1
+2011-03-30,United Kingdom,71
+2011-03-31,EIRE,1
+2011-03-31,France,3
+2011-03-31,Germany,2
+2011-03-31,Portugal,1
+2011-03-31,United Kingdom,58
+2011-04-01,EIRE,1
+2011-04-01,France,2
+2011-04-01,Germany,1
+2011-04-01,Israel,1
+2011-04-01,United Kingdom,69
+2011-04-03,United Kingdom,20
+2011-04-04,EIRE,2
+2011-04-04,France,1
+2011-04-04,Germany,2
+2011-04-04,United Kingdom,51
+2011-04-05,Finland,1
+2011-04-05,Japan,1
+2011-04-05,Netherlands,2
+2011-04-05,Poland,1
+2011-04-05,Singapore,1
+2011-04-05,United Kingdom,45
+2011-04-06,EIRE,1
+2011-04-06,United Kingdom,39
+2011-04-07,Belgium,1
+2011-04-07,EIRE,2
+2011-04-07,France,1
+2011-04-07,Germany,1
+2011-04-07,Iceland,1
+2011-04-07,Italy,1
+2011-04-07,United Kingdom,57
+2011-04-08,Australia,1
+2011-04-08,Germany,2
+2011-04-08,Greece,1
+2011-04-08,Portugal,1
+2011-04-08,United Kingdom,65
+2011-04-10,Belgium,1
+2011-04-10,United Kingdom,31
+2011-04-11,EIRE,2
+2011-04-11,Finland,1
+2011-04-11,Germany,2
+2011-04-11,Spain,1
+2011-04-11,United Kingdom,55
+2011-04-11,Unspecified,1
+2011-04-12,Belgium,1
+2011-04-12,Hong Kong,1
+2011-04-12,United Kingdom,59
+2011-04-13,Channel Islands,1
+2011-04-13,Portugal,1
+2011-04-13,United Kingdom,58
+2011-04-14,France,1
+2011-04-14,Germany,6
+2011-04-14,Switzerland,1
+2011-04-14,United Kingdom,78
+2011-04-15,Belgium,1
+2011-04-15,Brazil,1
+2011-04-15,Finland,1
+2011-04-15,Sweden,1
+2011-04-15,Switzerland,1
+2011-04-15,United Kingdom,51
+2011-04-17,EIRE,1
+2011-04-17,France,2
+2011-04-17,United Kingdom,39
+2011-04-18,Belgium,1
+2011-04-18,Japan,1
+2011-04-18,United Kingdom,66
+2011-04-19,EIRE,1
+2011-04-19,Germany,3
+2011-04-19,Italy,1
+2011-04-19,USA,1
+2011-04-19,United Kingdom,53
+2011-04-20,France,1
+2011-04-20,Germany,1
+2011-04-20,Switzerland,1
+2011-04-20,United Kingdom,60
+2011-04-21,Finland,1
+2011-04-21,France,2
+2011-04-21,Germany,2
+2011-04-21,Spain,1
+2011-04-21,Switzerland,1
+2011-04-21,United Kingdom,70
+2011-04-26,Austria,2
+2011-04-26,European Community,1
+2011-04-26,France,1
+2011-04-26,United Kingdom,67
+2011-04-27,EIRE,1
+2011-04-27,Germany,1
+2011-04-27,Sweden,1
+2011-04-27,United Kingdom,62
+2011-04-28,Belgium,1
+2011-04-28,France,1
+2011-04-28,Germany,1
+2011-04-28,Netherlands,1
+2011-04-28,Spain,1
+2011-04-28,United Kingdom,53
+2011-05-01,Germany,1
+2011-05-01,United Kingdom,17
+2011-05-03,EIRE,2
+2011-05-03,France,5
+2011-05-03,United Kingdom,57
+2011-05-04,Canada,1
+2011-05-04,Germany,4
+2011-05-04,Spain,1
+2011-05-04,United Kingdom,59
+2011-05-05,Belgium,1
+2011-05-05,EIRE,1
+2011-05-05,France,1
+2011-05-05,Germany,2
+2011-05-05,Poland,1
+2011-05-05,Switzerland,1
+2011-05-05,United Kingdom,81
+2011-05-06,Austria,1
+2011-05-06,Belgium,1
+2011-05-06,EIRE,1
+2011-05-06,Germany,1
+2011-05-06,Spain,1
+2011-05-06,United Kingdom,77
+2011-05-08,EIRE,1
+2011-05-08,France,1
+2011-05-08,United Kingdom,61
+2011-05-09,Bahrain,1
+2011-05-09,France,2
+2011-05-09,Germany,1
+2011-05-09,Switzerland,1
+2011-05-09,United Kingdom,66
+2011-05-10,Belgium,1
+2011-05-10,EIRE,3
+2011-05-10,France,1
+2011-05-10,Germany,2
+2011-05-10,United Kingdom,87
+2011-05-10,Unspecified,1
+2011-05-11,Denmark,1
+2011-05-11,France,2
+2011-05-11,Germany,1
+2011-05-11,Netherlands,2
+2011-05-11,Sweden,1
+2011-05-11,United Kingdom,73
+2011-05-12,Australia,1
+2011-05-12,Belgium,1
+2011-05-12,France,1
+2011-05-12,Germany,5
+2011-05-12,Netherlands,3
+2011-05-12,Portugal,1
+2011-05-12,Sweden,1
+2011-05-12,United Kingdom,71
+2011-05-13,France,3
+2011-05-13,Germany,2
+2011-05-13,Hong Kong,1
+2011-05-13,Japan,1
+2011-05-13,United Kingdom,66
+2011-05-15,EIRE,1
+2011-05-15,France,1
+2011-05-15,United Kingdom,29
+2011-05-16,EIRE,4
+2011-05-16,France,2
+2011-05-16,United Kingdom,61
+2011-05-17,Australia,1
+2011-05-17,Belgium,1
+2011-05-17,EIRE,1
+2011-05-17,France,1
+2011-05-17,Germany,1
+2011-05-17,United Kingdom,74
+2011-05-18,EIRE,1
+2011-05-18,France,3
+2011-05-18,Netherlands,1
+2011-05-18,Sweden,1
+2011-05-18,United Kingdom,67
+2011-05-19,Bahrain,1
+2011-05-19,Channel Islands,1
+2011-05-19,EIRE,2
+2011-05-19,France,2
+2011-05-19,Germany,6
+2011-05-19,United Kingdom,86
+2011-05-19,Unspecified,1
+2011-05-20,Australia,1
+2011-05-20,EIRE,1
+2011-05-20,France,1
+2011-05-20,Netherlands,1
+2011-05-20,United Kingdom,67
+2011-05-22,France,2
+2011-05-22,Germany,2
+2011-05-22,United Kingdom,57
+2011-05-23,Australia,1
+2011-05-23,Austria,1
+2011-05-23,Belgium,3
+2011-05-23,EIRE,1
+2011-05-23,France,1
+2011-05-23,Germany,4
+2011-05-23,United Kingdom,54
+2011-05-24,France,1
+2011-05-24,Germany,1
+2011-05-24,United Kingdom,66
+2011-05-25,France,3
+2011-05-25,Netherlands,1
+2011-05-25,Poland,2
+2011-05-25,United Kingdom,59
+2011-05-26,EIRE,3
+2011-05-26,France,2
+2011-05-26,Germany,5
+2011-05-26,Netherlands,1
+2011-05-26,Spain,1
+2011-05-26,United Kingdom,52
+2011-05-27,Belgium,1
+2011-05-27,France,1
+2011-05-27,Germany,1
+2011-05-27,United Kingdom,61
+2011-05-29,Germany,1
+2011-05-29,United Kingdom,23
+2011-05-31,France,1
+2011-05-31,Germany,1
+2011-05-31,Italy,1
+2011-05-31,Netherlands,2
+2011-05-31,Spain,1
+2011-05-31,Switzerland,1
+2011-05-31,United Kingdom,47
+2011-06-01,Belgium,1
+2011-06-01,Germany,1
+2011-06-01,Netherlands,2
+2011-06-01,United Kingdom,38
+2011-06-02,Germany,2
+2011-06-02,Sweden,1
+2011-06-02,United Kingdom,49
+2011-06-03,Cyprus,1
+2011-06-03,Germany,1
+2011-06-03,Netherlands,1
+2011-06-03,Poland,1
+2011-06-03,Spain,1
+2011-06-03,United Kingdom,39
+2011-06-05,Belgium,2
+2011-06-05,European Community,1
+2011-06-05,France,3
+2011-06-05,Germany,2
+2011-06-05,United Kingdom,59
+2011-06-06,EIRE,1
+2011-06-06,France,1
+2011-06-06,Germany,1
+2011-06-06,Netherlands,1
+2011-06-06,Spain,1
+2011-06-06,United Kingdom,51
+2011-06-07,Belgium,1
+2011-06-07,EIRE,1
+2011-06-07,Italy,1
+2011-06-07,Portugal,1
+2011-06-07,United Kingdom,73
+2011-06-08,Belgium,1
+2011-06-08,EIRE,2
+2011-06-08,France,4
+2011-06-08,Malta,1
+2011-06-08,Portugal,1
+2011-06-08,Switzerland,1
+2011-06-08,United Kingdom,89
+2011-06-09,Belgium,1
+2011-06-09,Denmark,1
+2011-06-09,EIRE,2
+2011-06-09,France,2
+2011-06-09,Germany,2
+2011-06-09,Iceland,1
+2011-06-09,Italy,1
+2011-06-09,Netherlands,1
+2011-06-09,Spain,1
+2011-06-09,Sweden,1
+2011-06-09,United Kingdom,72
+2011-06-10,France,1
+2011-06-10,Germany,1
+2011-06-10,Switzerland,1
+2011-06-10,United Kingdom,47
+2011-06-12,France,1
+2011-06-12,Germany,1
+2011-06-12,United Kingdom,37
+2011-06-13,EIRE,1
+2011-06-13,France,3
+2011-06-13,Germany,3
+2011-06-13,United Kingdom,52
+2011-06-14,United Kingdom,57
+2011-06-15,Australia,2
+2011-06-15,EIRE,2
+2011-06-15,France,5
+2011-06-15,Portugal,1
+2011-06-15,United Kingdom,49
+2011-06-16,EIRE,1
+2011-06-16,France,1
+2011-06-16,Germany,2
+2011-06-16,Poland,1
+2011-06-16,Spain,1
+2011-06-16,United Kingdom,77
+2011-06-17,Belgium,2
+2011-06-17,Channel Islands,1
+2011-06-17,EIRE,1
+2011-06-17,France,1
+2011-06-17,United Kingdom,47
+2011-06-19,EIRE,1
+2011-06-19,France,1
+2011-06-19,Netherlands,1
+2011-06-19,Spain,3
+2011-06-19,United Kingdom,54
+2011-06-20,Canada,1
+2011-06-20,Denmark,1
+2011-06-20,France,2
+2011-06-20,Germany,1
+2011-06-20,Netherlands,1
+2011-06-20,Norway,2
+2011-06-20,United Kingdom,64
+2011-06-20,Unspecified,1
+2011-06-21,EIRE,1
+2011-06-21,France,1
+2011-06-21,Germany,1
+2011-06-21,Netherlands,1
+2011-06-21,Norway,1
+2011-06-21,United Kingdom,50
+2011-06-22,Belgium,1
+2011-06-22,EIRE,2
+2011-06-22,France,2
+2011-06-22,Hong Kong,1
+2011-06-22,Japan,1
+2011-06-22,Malta,1
+2011-06-22,United Kingdom,50
+2011-06-23,Belgium,1
+2011-06-23,Denmark,1
+2011-06-23,EIRE,2
+2011-06-23,Finland,1
+2011-06-23,Germany,1
+2011-06-23,Sweden,1
+2011-06-23,United Kingdom,65
+2011-06-24,EIRE,3
+2011-06-24,France,1
+2011-06-24,Germany,1
+2011-06-24,Switzerland,1
+2011-06-24,United Kingdom,44
+2011-06-26,Germany,1
+2011-06-26,Spain,1
+2011-06-26,Switzerland,1
+2011-06-26,United Kingdom,23
+2011-06-27,EIRE,2
+2011-06-27,France,1
+2011-06-27,United Kingdom,42
+2011-06-28,France,1
+2011-06-28,Netherlands,3
+2011-06-28,United Kingdom,49
+2011-06-29,EIRE,3
+2011-06-29,United Kingdom,39
+2011-06-30,Australia,2
+2011-06-30,Belgium,1
+2011-06-30,EIRE,1
+2011-06-30,Germany,3
+2011-06-30,United Kingdom,63
+2011-07-01,EIRE,3
+2011-07-01,France,2
+2011-07-01,Germany,1
+2011-07-01,Switzerland,1
+2011-07-01,United Kingdom,41
+2011-07-03,United Kingdom,25
+2011-07-04,EIRE,3
+2011-07-04,France,1
+2011-07-04,Germany,1
+2011-07-04,Spain,1
+2011-07-04,United Kingdom,44
+2011-07-05,EIRE,1
+2011-07-05,Finland,1
+2011-07-05,France,1
+2011-07-05,United Kingdom,70
+2011-07-06,Belgium,1
+2011-07-06,France,1
+2011-07-06,Spain,2
+2011-07-06,Sweden,1
+2011-07-06,United Kingdom,65
+2011-07-07,Belgium,1
+2011-07-07,Germany,3
+2011-07-07,Spain,2
+2011-07-07,United Kingdom,70
+2011-07-08,France,3
+2011-07-08,Germany,2
+2011-07-08,Switzerland,1
+2011-07-08,United Kingdom,57
+2011-07-08,Unspecified,1
+2011-07-10,United Kingdom,24
+2011-07-11,Canada,1
+2011-07-11,France,2
+2011-07-11,Greece,1
+2011-07-11,Spain,1
+2011-07-11,United Kingdom,47
+2011-07-12,Austria,1
+2011-07-12,France,4
+2011-07-12,Germany,3
+2011-07-12,United Kingdom,45
+2011-07-13,Australia,2
+2011-07-13,Belgium,1
+2011-07-13,France,1
+2011-07-13,Germany,1
+2011-07-13,Poland,1
+2011-07-13,Portugal,2
+2011-07-13,United Kingdom,50
+2011-07-14,Australia,1
+2011-07-14,EIRE,2
+2011-07-14,Finland,1
+2011-07-14,Germany,2
+2011-07-14,Israel,1
+2011-07-14,United Kingdom,62
+2011-07-14,Unspecified,1
+2011-07-15,Germany,2
+2011-07-15,Poland,1
+2011-07-15,United Kingdom,37
+2011-07-17,France,1
+2011-07-17,Germany,1
+2011-07-17,Switzerland,1
+2011-07-17,United Kingdom,48
+2011-07-18,EIRE,2
+2011-07-18,France,2
+2011-07-18,Singapore,1
+2011-07-18,United Kingdom,52
+2011-07-19,Australia,2
+2011-07-19,EIRE,4
+2011-07-19,Finland,1
+2011-07-19,France,1
+2011-07-19,Germany,5
+2011-07-19,United Kingdom,52
+2011-07-20,Germany,2
+2011-07-20,Netherlands,1
+2011-07-20,Portugal,1
+2011-07-20,Spain,1
+2011-07-20,United Kingdom,51
+2011-07-21,EIRE,3
+2011-07-21,European Community,1
+2011-07-21,Germany,2
+2011-07-21,United Kingdom,70
+2011-07-22,Germany,1
+2011-07-22,Norway,1
+2011-07-22,United Kingdom,41
+2011-07-24,Australia,1
+2011-07-24,France,1
+2011-07-24,Germany,1
+2011-07-24,Japan,1
+2011-07-24,United Kingdom,54
+2011-07-25,Denmark,1
+2011-07-25,Germany,2
+2011-07-25,Spain,1
+2011-07-25,Switzerland,1
+2011-07-25,United Kingdom,53
+2011-07-26,Australia,1
+2011-07-26,EIRE,1
+2011-07-26,Italy,1
+2011-07-26,Switzerland,1
+2011-07-26,United Kingdom,47
+2011-07-27,Belgium,1
+2011-07-27,EIRE,2
+2011-07-27,France,1
+2011-07-27,Germany,1
+2011-07-27,Japan,1
+2011-07-27,United Kingdom,42
+2011-07-28,Austria,1
+2011-07-28,Belgium,1
+2011-07-28,EIRE,3
+2011-07-28,Germany,1
+2011-07-28,Spain,1
+2011-07-28,United Kingdom,71
+2011-07-28,Unspecified,2
+2011-07-29,EIRE,1
+2011-07-29,France,1
+2011-07-29,United Kingdom,62
+2011-07-31,EIRE,2
+2011-07-31,Sweden,2
+2011-07-31,Switzerland,1
+2011-07-31,United Kingdom,37
+2011-08-01,Channel Islands,1
+2011-08-01,Germany,1
+2011-08-01,United Kingdom,37
+2011-08-02,Belgium,1
+2011-08-02,France,1
+2011-08-02,Germany,3
+2011-08-02,Iceland,1
+2011-08-02,Switzerland,1
+2011-08-02,United Kingdom,37
+2011-08-03,France,1
+2011-08-03,Germany,1
+2011-08-03,Poland,1
+2011-08-03,United Kingdom,61
+2011-08-04,Belgium,1
+2011-08-04,EIRE,1
+2011-08-04,Finland,1
+2011-08-04,France,1
+2011-08-04,Germany,2
+2011-08-04,Italy,1
+2011-08-04,Spain,2
+2011-08-04,Sweden,1
+2011-08-04,United Kingdom,72
+2011-08-05,EIRE,1
+2011-08-05,France,2
+2011-08-05,Germany,2
+2011-08-05,Italy,1
+2011-08-05,United Kingdom,49
+2011-08-07,Germany,1
+2011-08-07,United Kingdom,29
+2011-08-08,Austria,1
+2011-08-08,EIRE,1
+2011-08-08,Germany,1
+2011-08-08,Sweden,1
+2011-08-08,United Kingdom,35
+2011-08-09,Germany,1
+2011-08-09,Netherlands,2
+2011-08-09,United Kingdom,37
+2011-08-10,Denmark,1
+2011-08-10,EIRE,1
+2011-08-10,France,1
+2011-08-10,Italy,1
+2011-08-10,Norway,1
+2011-08-10,Switzerland,1
+2011-08-10,United Kingdom,43
+2011-08-11,Belgium,1
+2011-08-11,EIRE,2
+2011-08-11,Finland,1
+2011-08-11,Netherlands,1
+2011-08-11,United Kingdom,62
+2011-08-12,Australia,1
+2011-08-12,Belgium,1
+2011-08-12,EIRE,2
+2011-08-12,France,1
+2011-08-12,Netherlands,1
+2011-08-12,Norway,1
+2011-08-12,United Kingdom,43
+2011-08-14,France,1
+2011-08-14,United Kingdom,24
+2011-08-15,EIRE,1
+2011-08-15,France,1
+2011-08-15,Germany,1
+2011-08-15,Malta,1
+2011-08-15,Portugal,1
+2011-08-15,United Kingdom,43
+2011-08-16,Germany,1
+2011-08-16,Spain,2
+2011-08-16,Sweden,1
+2011-08-16,United Kingdom,47
+2011-08-17,EIRE,3
+2011-08-17,France,1
+2011-08-17,Germany,2
+2011-08-17,Spain,1
+2011-08-17,United Kingdom,47
+2011-08-18,Australia,1
+2011-08-18,EIRE,1
+2011-08-18,France,2
+2011-08-18,Israel,1
+2011-08-18,United Kingdom,64
+2011-08-19,Austria,1
+2011-08-19,Belgium,2
+2011-08-19,EIRE,1
+2011-08-19,France,1
+2011-08-19,Germany,2
+2011-08-19,Switzerland,1
+2011-08-19,United Kingdom,46
+2011-08-21,Channel Islands,1
+2011-08-21,EIRE,1
+2011-08-21,France,2
+2011-08-21,Germany,1
+2011-08-21,Spain,1
+2011-08-21,United Kingdom,33
+2011-08-22,Germany,3
+2011-08-22,Malta,1
+2011-08-22,United Kingdom,59
+2011-08-22,Unspecified,2
+2011-08-23,Channel Islands,3
+2011-08-23,EIRE,1
+2011-08-23,France,2
+2011-08-23,Germany,1
+2011-08-23,Hong Kong,1
+2011-08-23,Netherlands,1
+2011-08-23,United Kingdom,51
+2011-08-24,France,2
+2011-08-24,Germany,7
+2011-08-24,Spain,1
+2011-08-24,United Kingdom,66
+2011-08-25,Belgium,2
+2011-08-25,Canada,1
+2011-08-25,France,4
+2011-08-25,Germany,2
+2011-08-25,Italy,1
+2011-08-25,Sweden,1
+2011-08-25,United Kingdom,62
+2011-08-26,EIRE,2
+2011-08-26,Finland,1
+2011-08-26,France,1
+2011-08-26,Germany,2
+2011-08-26,Netherlands,2
+2011-08-26,United Kingdom,37
+2011-08-28,Spain,1
+2011-08-28,United Kingdom,36
+2011-08-30,Germany,1
+2011-08-30,Poland,1
+2011-08-30,United Kingdom,38
+2011-08-31,Belgium,1
+2011-08-31,France,3
+2011-08-31,Germany,2
+2011-08-31,Spain,1
+2011-08-31,United Kingdom,37
+2011-09-01,Australia,2
+2011-09-01,EIRE,2
+2011-09-01,Norway,1
+2011-09-01,United Arab Emirates,1
+2011-09-01,United Kingdom,69
+2011-09-02,Belgium,1
+2011-09-02,EIRE,1
+2011-09-02,Finland,1
+2011-09-02,France,3
+2011-09-02,Germany,1
+2011-09-02,Portugal,1
+2011-09-02,Sweden,1
+2011-09-02,United Kingdom,63
+2011-09-02,Unspecified,1
+2011-09-04,EIRE,1
+2011-09-04,France,1
+2011-09-04,Germany,5
+2011-09-04,United Kingdom,43
+2011-09-05,Australia,1
+2011-09-05,EIRE,2
+2011-09-05,France,2
+2011-09-05,Poland,2
+2011-09-05,Spain,1
+2011-09-05,United Kingdom,59
+2011-09-06,EIRE,2
+2011-09-06,Germany,4
+2011-09-06,United Kingdom,56
+2011-09-07,EIRE,4
+2011-09-07,France,3
+2011-09-07,United Kingdom,44
+2011-09-08,EIRE,2
+2011-09-08,France,2
+2011-09-08,Germany,3
+2011-09-08,Netherlands,2
+2011-09-08,Spain,1
+2011-09-08,United Kingdom,65
+2011-09-09,Belgium,1
+2011-09-09,France,3
+2011-09-09,Israel,1
+2011-09-09,Netherlands,1
+2011-09-09,Norway,1
+2011-09-09,United Kingdom,54
+2011-09-11,France,1
+2011-09-11,Germany,3
+2011-09-11,United Kingdom,71
+2011-09-12,United Kingdom,68
+2011-09-13,Finland,1
+2011-09-13,France,1
+2011-09-13,Germany,1
+2011-09-13,Netherlands,1
+2011-09-13,Sweden,1
+2011-09-13,United Kingdom,62
+2011-09-14,EIRE,1
+2011-09-14,France,1
+2011-09-14,Germany,1
+2011-09-14,Japan,1
+2011-09-14,Switzerland,1
+2011-09-14,United Kingdom,63
+2011-09-15,EIRE,2
+2011-09-15,France,3
+2011-09-15,Norway,1
+2011-09-15,United Kingdom,74
+2011-09-16,Australia,1
+2011-09-16,Germany,3
+2011-09-16,United Kingdom,46
+2011-09-18,United Kingdom,27
+2011-09-19,Belgium,1
+2011-09-19,Channel Islands,1
+2011-09-19,Cyprus,1
+2011-09-19,EIRE,1
+2011-09-19,France,4
+2011-09-19,Germany,4
+2011-09-19,Netherlands,2
+2011-09-19,Norway,1
+2011-09-19,Spain,1
+2011-09-19,United Kingdom,53
+2011-09-20,EIRE,2
+2011-09-20,France,1
+2011-09-20,Germany,1
+2011-09-20,Italy,1
+2011-09-20,Norway,1
+2011-09-20,United Kingdom,64
+2011-09-21,Belgium,1
+2011-09-21,Denmark,1
+2011-09-21,EIRE,1
+2011-09-21,France,4
+2011-09-21,Germany,2
+2011-09-21,Spain,1
+2011-09-21,Switzerland,1
+2011-09-21,United Kingdom,64
+2011-09-22,Belgium,2
+2011-09-22,EIRE,3
+2011-09-22,Finland,1
+2011-09-22,France,4
+2011-09-22,Germany,3
+2011-09-22,Netherlands,1
+2011-09-22,Portugal,1
+2011-09-22,Switzerland,1
+2011-09-22,United Kingdom,94
+2011-09-23,EIRE,2
+2011-09-23,France,1
+2011-09-23,Germany,4
+2011-09-23,Spain,2
+2011-09-23,United Kingdom,55
+2011-09-25,Australia,1
+2011-09-25,Finland,1
+2011-09-25,France,2
+2011-09-25,Portugal,1
+2011-09-25,Spain,1
+2011-09-25,United Kingdom,69
+2011-09-26,Channel Islands,1
+2011-09-26,Denmark,1
+2011-09-26,EIRE,2
+2011-09-26,Germany,1
+2011-09-26,United Kingdom,60
+2011-09-27,EIRE,1
+2011-09-27,France,1
+2011-09-27,Germany,1
+2011-09-27,Spain,1
+2011-09-27,United Kingdom,75
+2011-09-28,Australia,3
+2011-09-28,Belgium,1
+2011-09-28,EIRE,5
+2011-09-28,France,1
+2011-09-28,Germany,1
+2011-09-28,Norway,1
+2011-09-28,Switzerland,1
+2011-09-28,United Kingdom,72
+2011-09-29,Denmark,1
+2011-09-29,France,4
+2011-09-29,Germany,2
+2011-09-29,Switzerland,1
+2011-09-29,United Kingdom,96
+2011-09-30,EIRE,3
+2011-09-30,France,3
+2011-09-30,Germany,1
+2011-09-30,Sweden,1
+2011-09-30,United Kingdom,65
+2011-10-02,United Kingdom,35
+2011-10-03,France,1
+2011-10-03,United Kingdom,65
+2011-10-04,Belgium,1
+2011-10-04,Cyprus,1
+2011-10-04,Finland,1
+2011-10-04,France,2
+2011-10-04,Israel,2
+2011-10-04,United Kingdom,74
+2011-10-05,Australia,2
+2011-10-05,Channel Islands,3
+2011-10-05,France,4
+2011-10-05,Germany,3
+2011-10-05,Netherlands,1
+2011-10-05,Switzerland,1
+2011-10-05,United Kingdom,81
+2011-10-06,Australia,2
+2011-10-06,EIRE,1
+2011-10-06,France,1
+2011-10-06,Germany,8
+2011-10-06,Netherlands,2
+2011-10-06,Portugal,2
+2011-10-06,United Kingdom,104
+2011-10-07,Cyprus,1
+2011-10-07,Czech Republic,1
+2011-10-07,Denmark,1
+2011-10-07,EIRE,1
+2011-10-07,France,2
+2011-10-07,Germany,5
+2011-10-07,Netherlands,1
+2011-10-07,Spain,1
+2011-10-07,United Kingdom,74
+2011-10-09,United Kingdom,39
+2011-10-10,Belgium,1
+2011-10-10,EIRE,3
+2011-10-10,France,2
+2011-10-10,Germany,1
+2011-10-10,USA,1
+2011-10-10,United Kingdom,91
+2011-10-11,Belgium,1
+2011-10-11,Denmark,1
+2011-10-11,EIRE,3
+2011-10-11,France,1
+2011-10-11,Germany,2
+2011-10-11,Portugal,1
+2011-10-11,Switzerland,1
+2011-10-11,United Kingdom,71
+2011-10-12,EIRE,5
+2011-10-12,Finland,2
+2011-10-12,France,5
+2011-10-12,Germany,4
+2011-10-12,Norway,1
+2011-10-12,Switzerland,1
+2011-10-12,United Kingdom,68
+2011-10-13,Belgium,1
+2011-10-13,Cyprus,1
+2011-10-13,Finland,1
+2011-10-13,France,1
+2011-10-13,Germany,2
+2011-10-13,Italy,1
+2011-10-13,Portugal,1
+2011-10-13,RSA,1
+2011-10-13,United Kingdom,67
+2011-10-14,Belgium,1
+2011-10-14,Channel Islands,2
+2011-10-14,EIRE,1
+2011-10-14,France,1
+2011-10-14,Germany,2
+2011-10-14,Portugal,1
+2011-10-14,Singapore,1
+2011-10-14,Spain,1
+2011-10-14,United Kingdom,61
+2011-10-16,United Kingdom,35
+2011-10-17,Belgium,1
+2011-10-17,EIRE,7
+2011-10-17,Germany,4
+2011-10-17,Portugal,1
+2011-10-17,Sweden,1
+2011-10-17,United Kingdom,73
+2011-10-18,Austria,1
+2011-10-18,EIRE,2
+2011-10-18,Germany,3
+2011-10-18,Hong Kong,1
+2011-10-18,Italy,1
+2011-10-18,Netherlands,1
+2011-10-18,Spain,1
+2011-10-18,United Kingdom,74
+2011-10-19,Cyprus,1
+2011-10-19,EIRE,1
+2011-10-19,France,2
+2011-10-19,Germany,5
+2011-10-19,Portugal,1
+2011-10-19,Spain,1
+2011-10-19,United Kingdom,72
+2011-10-20,EIRE,2
+2011-10-20,France,1
+2011-10-20,Germany,3
+2011-10-20,Netherlands,3
+2011-10-20,Spain,1
+2011-10-20,United Kingdom,77
+2011-10-21,Belgium,1
+2011-10-21,Denmark,1
+2011-10-21,EIRE,2
+2011-10-21,Germany,2
+2011-10-21,Netherlands,3
+2011-10-21,USA,1
+2011-10-21,United Kingdom,54
+2011-10-23,United Kingdom,41
+2011-10-24,EIRE,1
+2011-10-24,Italy,1
+2011-10-24,Spain,1
+2011-10-24,United Kingdom,73
+2011-10-25,Germany,2
+2011-10-25,Italy,1
+2011-10-25,Portugal,1
+2011-10-25,Switzerland,1
+2011-10-25,United Kingdom,70
+2011-10-26,Belgium,1
+2011-10-26,Germany,2
+2011-10-26,Japan,2
+2011-10-26,Spain,1
+2011-10-26,Switzerland,1
+2011-10-26,United Kingdom,85
+2011-10-27,Finland,1
+2011-10-27,France,4
+2011-10-27,Germany,2
+2011-10-27,Netherlands,3
+2011-10-27,Norway,2
+2011-10-27,United Kingdom,91
+2011-10-28,Belgium,1
+2011-10-28,France,3
+2011-10-28,Germany,2
+2011-10-28,Hong Kong,1
+2011-10-28,Norway,2
+2011-10-28,Switzerland,2
+2011-10-28,United Kingdom,66
+2011-10-30,Belgium,1
+2011-10-30,EIRE,1
+2011-10-30,France,1
+2011-10-30,Italy,1
+2011-10-30,Spain,1
+2011-10-30,Sweden,1
+2011-10-30,United Kingdom,90
+2011-10-31,Belgium,1
+2011-10-31,EIRE,1
+2011-10-31,Finland,1
+2011-10-31,France,2
+2011-10-31,Germany,4
+2011-10-31,Iceland,1
+2011-10-31,Italy,1
+2011-10-31,United Kingdom,58
+2011-11-01,EIRE,2
+2011-11-01,France,3
+2011-11-01,United Kingdom,71
+2011-11-02,Australia,1
+2011-11-02,France,1
+2011-11-02,Germany,1
+2011-11-02,Italy,1
+2011-11-02,Netherlands,3
+2011-11-02,Poland,1
+2011-11-02,United Kingdom,77
+2011-11-03,Australia,1
+2011-11-03,France,3
+2011-11-03,Germany,2
+2011-11-03,Norway,1
+2011-11-03,Portugal,1
+2011-11-03,Spain,1
+2011-11-03,United Kingdom,93
+2011-11-04,Australia,1
+2011-11-04,Belgium,2
+2011-11-04,Finland,2
+2011-11-04,France,2
+2011-11-04,Poland,1
+2011-11-04,Spain,1
+2011-11-04,United Kingdom,84
+2011-11-06,Channel Islands,2
+2011-11-06,Germany,3
+2011-11-06,Norway,1
+2011-11-06,Sweden,1
+2011-11-06,Switzerland,1
+2011-11-06,United Kingdom,94
+2011-11-07,Belgium,1
+2011-11-07,EIRE,4
+2011-11-07,France,1
+2011-11-07,Germany,2
+2011-11-07,Portugal,1
+2011-11-07,United Kingdom,83
+2011-11-08,Belgium,2
+2011-11-08,France,2
+2011-11-08,Spain,1
+2011-11-08,United Kingdom,102
+2011-11-09,EIRE,1
+2011-11-09,France,2
+2011-11-09,Germany,1
+2011-11-09,United Kingdom,115
+2011-11-10,EIRE,1
+2011-11-10,France,7
+2011-11-10,Germany,2
+2011-11-10,Netherlands,3
+2011-11-10,Spain,2
+2011-11-10,United Kingdom,112
+2011-11-11,EIRE,3
+2011-11-11,France,6
+2011-11-11,Germany,6
+2011-11-11,Portugal,1
+2011-11-11,Sweden,1
+2011-11-11,Switzerland,1
+2011-11-11,United Kingdom,84
+2011-11-13,Austria,1
+2011-11-13,EIRE,4
+2011-11-13,France,1
+2011-11-13,United Kingdom,81
+2011-11-14,Austria,1
+2011-11-14,EIRE,1
+2011-11-14,Finland,1
+2011-11-14,France,3
+2011-11-14,Germany,2
+2011-11-14,Portugal,2
+2011-11-14,Sweden,1
+2011-11-14,United Kingdom,95
+2011-11-15,Australia,2
+2011-11-15,EIRE,5
+2011-11-15,France,2
+2011-11-15,Germany,2
+2011-11-15,Sweden,1
+2011-11-15,United Kingdom,95
+2011-11-16,EIRE,3
+2011-11-16,France,2
+2011-11-16,Germany,10
+2011-11-16,Netherlands,1
+2011-11-16,United Kingdom,113
+2011-11-16,Unspecified,1
+2011-11-17,Belgium,2
+2011-11-17,Channel Islands,1
+2011-11-17,Denmark,1
+2011-11-17,EIRE,2
+2011-11-17,Finland,2
+2011-11-17,France,4
+2011-11-17,Germany,5
+2011-11-17,Italy,1
+2011-11-17,Japan,1
+2011-11-17,Malta,1
+2011-11-17,Portugal,1
+2011-11-17,Spain,2
+2011-11-17,United Kingdom,113
+2011-11-18,Belgium,1
+2011-11-18,Cyprus,1
+2011-11-18,EIRE,1
+2011-11-18,France,3
+2011-11-18,Germany,4
+2011-11-18,Italy,2
+2011-11-18,Netherlands,1
+2011-11-18,Norway,1
+2011-11-18,Switzerland,1
+2011-11-18,United Kingdom,93
+2011-11-20,Belgium,1
+2011-11-20,EIRE,1
+2011-11-20,France,2
+2011-11-20,Germany,1
+2011-11-20,Netherlands,1
+2011-11-20,Spain,2
+2011-11-20,United Kingdom,92
+2011-11-21,EIRE,2
+2011-11-21,France,1
+2011-11-21,Germany,2
+2011-11-21,Italy,1
+2011-11-21,Portugal,1
+2011-11-21,Spain,1
+2011-11-21,United Kingdom,92
+2011-11-22,Belgium,1
+2011-11-22,EIRE,3
+2011-11-22,France,2
+2011-11-22,Germany,2
+2011-11-22,Italy,2
+2011-11-22,Netherlands,2
+2011-11-22,Sweden,1
+2011-11-22,United Kingdom,121
+2011-11-23,EIRE,1
+2011-11-23,Finland,1
+2011-11-23,France,2
+2011-11-23,Germany,3
+2011-11-23,Italy,1
+2011-11-23,Netherlands,3
+2011-11-23,Spain,1
+2011-11-23,Switzerland,1
+2011-11-23,United Kingdom,117
+2011-11-24,Australia,1
+2011-11-24,EIRE,1
+2011-11-24,France,2
+2011-11-24,Germany,7
+2011-11-24,Portugal,2
+2011-11-24,Spain,1
+2011-11-24,United Kingdom,97
+2011-11-24,Unspecified,1
+2011-11-25,EIRE,1
+2011-11-25,France,3
+2011-11-25,Germany,1
+2011-11-25,Norway,1
+2011-11-25,United Kingdom,77
+2011-11-27,EIRE,1
+2011-11-27,United Kingdom,56
+2011-11-28,EIRE,2
+2011-11-28,France,3
+2011-11-28,Germany,2
+2011-11-28,United Kingdom,107
+2011-11-29,Belgium,1
+2011-11-29,Finland,1
+2011-11-29,France,2
+2011-11-29,Germany,4
+2011-11-29,Japan,1
+2011-11-29,Spain,1
+2011-11-29,Switzerland,1
+2011-11-29,United Kingdom,124
+2011-11-30,Denmark,1
+2011-11-30,EIRE,3
+2011-11-30,Finland,1
+2011-11-30,France,5
+2011-11-30,Germany,2
+2011-11-30,Netherlands,1
+2011-11-30,Norway,1
+2011-11-30,United Kingdom,93

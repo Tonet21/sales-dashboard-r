@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.RDataTmp
+data/raw.zip
+data/online_retail_II.csv
+.httr-oauth
+.DS_Store
+.quarto
